@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.tmp
+.locks/
+packed/
+reply.txt
+.DS_Store
