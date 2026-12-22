@@ -1,10 +1,10 @@
-# any-llm-brain
+# AI brain for any LLM: a small AI operating system (AI OS)
 
-This is a folder of plain files that gives a language model a memory of who you are, what you are working on, what you decided and what is still open. An agent that can open files works in the folder directly, and for a plain chat window one command packs a project into a text you paste and another files the updates the model sends back.
+People call a setup like this a second brain or an AI operating system (AI OS). It is a folder of plain files that gives a language model a memory of who you are, what you are working on, what you decided and what is still open. An agent that can open files works in the folder directly, and for a plain chat window one command packs a project into a text you paste and another files the updates the model sends back.
 
 It is for people who use more than one model or tool and are tired of explaining the same things to each of them. You need Python 3.9 or later. There is nothing else to install.
 
-If you use Claude Code, see [claude-code-brain](https://github.com/HardboundStudio/claude-code-brain), which has the same layout and adds two hooks.
+If you use Claude Code, see [claude-code-brain-ai-os](https://github.com/HardboundStudio/claude-code-brain-ai-os), which has the same layout and adds two hooks.
 
 ## Quick start for an agent that can open files
 
@@ -131,4 +131,4 @@ python tools/safe_edit.py replace memory/priorities.md --old "..." --new "..."
 
 MIT. See [LICENSE](LICENSE).
 
-Made by [Hardbound Studio](https://hardboundstudio.com/?utm_source=github&utm_medium=readme&utm_campaign=any-llm-brain), private apps bought once.
+Made by [Hardbound Studio](https://hardboundstudio.com/?utm_source=github&utm_medium=readme&utm_campaign=ai-brain-os), private apps bought once.
